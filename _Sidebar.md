@@ -1,0 +1,1 @@
+Although I mainly made the Crawlbug project for one of my other projects (I'm working on developing a search engine) feel free to contact me, comment, or just create a pull request if you'd like to contribute.
